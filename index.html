@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Chi phí NVL &amp; Doanh thu – Tiệm Cà Phê A+ 2026</title>
+<link rel="icon" href="assets/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Lora:wght@400;500&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="ca-wrap">
+  <header class="ca-head" id="tong-quan">
+    <img class="ca-logo" src="assets/logo.jpg" alt="Logo A+ Coffee Pure">
+    <div class="ca-brand">
+      <span class="ca-eyebrow">Tiệm Cà Phê A+ · TVD · HHT · KADO</span>
+      <h1>Chi phí NVL &amp; Doanh thu</h1>
+    </div>
+    <nav class="ca-pages" role="group" aria-label="Chọn trang">
+      <button type="button" data-tab="trang-chi-nhanh" aria-pressed="true">Chi nhánh</button>
+      <button type="button" data-tab="trang-nxt" aria-pressed="false">Nhập – Xuất – Tồn chi nhánh</button>
+      <button type="button" data-tab="trang-kho" aria-pressed="false">Kho tổng</button>
+    </nav>
+    <p class="ca-lead" id="lead-cn">Tháng <b data-draw="kpi" data-source="kpi" data-field="thang">—</b>, tổng chi phí chiếm <b data-draw="kpi" data-source="kpi" data-field="pct_cp">—</b> doanh thu (<b data-draw="delta" data-source="kpi" data-field="d_pct_cp" data-good="down">—</b> so với tháng trước); hủy hàng bằng <b data-draw="kpi" data-source="kpi" data-field="ty_le_huy">—</b> giá trị xuất bán.</p>
+  </header>
+
+  <div class="ca-filters" id="bo-loc">
+    <label>Tháng
+      <select class="dash-select" data-draw="thang" aria-label="Tháng"></select>
+    </label>
+    <label id="loc-cn">Chi nhánh
+      <select class="dash-select" id="sel-cn" aria-label="Chi nhánh">
+        <option value="">Tất cả chi nhánh</option>
+        <option value="TVD">TVD</option>
+        <option value="HHT">HHT</option>
+        <option value="KADO">KADO</option>
+      </select>
+    </label>
+    <label id="loc-nvl">Nguyên liệu
+      <select class="dash-select" data-draw="nvlsel" aria-label="Nguyên liệu"></select>
+    </label>
+  </div>
+
+  <section class="ca-page" id="trang-chi-nhanh">
+  <section class="ca-grid" id="the-chinh">
+    <div class="ca-card main"><span class="ca-lbl">Doanh thu</span>
+      <span class="ca-val" data-draw="kpi" data-source="kpi" data-field="doanh_thu">—</span>
+      <span class="ca-sub"><span data-draw="delta" data-source="kpi" data-field="d_doanh_thu" data-good="up">—</span> so với tháng trước</span></div>
+    <div class="ca-card main"><span class="ca-lbl">Tổng chi phí</span>
+      <span class="ca-val" data-draw="kpi" data-source="kpi" data-field="tong_chi_phi">—</span>
+      <span class="ca-sub"><span data-draw="delta" data-source="kpi" data-field="d_tong_chi_phi" data-good="down">—</span> so với tháng trước</span>
+      <span class="ca-ratio">= <b data-draw="kpi" data-source="kpi" data-field="pct_cp">—</b> doanh thu <span data-draw="delta" data-source="kpi" data-field="d_pct_cp" data-good="down">—</span></span></div>
+    <div class="ca-card main"><span class="ca-lbl">Chi phí NVL</span>
+      <span class="ca-val" data-draw="kpi" data-source="kpi" data-field="cp_nvl">—</span>
+      <span class="ca-sub"><span data-draw="delta" data-source="kpi" data-field="d_cp_nvl" data-good="down">—</span> so với tháng trước</span>
+      <span class="ca-ratio">= <b data-draw="kpi" data-source="kpi" data-field="pct_nvl_dt">—</b> doanh thu <span data-draw="delta" data-source="kpi" data-field="d_pct_nvl_dt" data-good="down">—</span></span></div>
+  </section>
+
+  <section class="ca-grid" id="the-phu">
+    <div class="ca-card"><span class="ca-lbl">Xuất bán</span>
+      <span class="ca-val" data-draw="kpi" data-source="kpi" data-field="xuat_ban">—</span>
+      <span class="ca-sub"><span data-draw="delta" data-source="kpi" data-field="d_xuat_ban" data-good="none">—</span> so với tháng trước</span>
+      <span class="ca-ratio">= <b data-draw="kpi" data-source="kpi" data-field="pct_xb_dt">—</b> doanh thu <span data-draw="delta" data-source="kpi" data-field="d_pct_xb_dt" data-good="down">—</span></span></div>
+    <div class="ca-card"><span class="ca-lbl">Hủy hàng</span>
+      <span class="ca-val" data-draw="kpi" data-source="kpi" data-field="huy_hang">—</span>
+      <span class="ca-sub"><span data-draw="delta" data-source="kpi" data-field="d_huy_hang" data-good="down">—</span> so với tháng trước</span>
+      <span class="ca-ratio">= <b data-draw="kpi" data-source="kpi" data-field="ty_le_huy">—</b> xuất bán <span data-draw="delta" data-source="kpi" data-field="d_ty_le_huy" data-good="down">—</span></span></div>
+    <div class="ca-card"><span class="ca-lbl">Hao hụt (thiếu kho)</span>
+      <span class="ca-val" data-draw="kpi" data-source="kpi" data-field="hao_hut">—</span>
+      <span class="ca-sub"><span data-draw="delta" data-source="kpi" data-field="d_hao_hut" data-good="down">—</span> so với tháng trước</span>
+      <span class="ca-ratio">= <b data-draw="kpi" data-source="kpi" data-field="pct_hh_xb">—</b> xuất bán <span data-draw="delta" data-source="kpi" data-field="d_pct_hh_xb" data-good="down">—</span></span></div>
+    <div class="ca-card"><span class="ca-lbl">Dụng cụ, Decor, Tiêu hao</span>
+      <span class="ca-val" data-draw="kpi" data-source="kpi" data-field="dung_cu">—</span>
+      <span class="ca-sub"><span data-draw="delta" data-source="kpi" data-field="d_dung_cu" data-good="down">—</span> so với tháng trước</span></div>
+    <div class="ca-card"><span class="ca-lbl">Tồn kho NVL cuối tháng</span>
+      <span class="ca-val" data-draw="kpi" data-source="kpi" data-field="ton_cuoi">—</span>
+      <span class="ca-sub">Đầu tháng: <span data-draw="kpi" data-source="kpi" data-field="ton_dau">—</span></span></div>
+  </section>
+
+  <section class="ca-card" id="so-sanh-chi-nhanh">
+    <h2 class="ca-h2">So sánh 3 chi nhánh – tháng đang chọn</h2>
+    <p class="ca-note">Mỗi cột tỷ lệ: <span class="ca-bad">⚠ đỏ</span> là chi nhánh cao nhất (cần để ý), <span class="ca-good">xanh</span> là thấp nhất. Dòng nhỏ bên dưới là thay đổi so với tháng trước. Bấm một dòng để xem riêng chi nhánh đó.</p>
+    <div class="ca-tablewrap">
+      <table class="ca-table">
+        <thead><tr>
+          <th>Chi nhánh</th><th class="r">Doanh thu</th><th class="r">Tổng chi phí</th><th class="r">Tổng CP / DT</th><th class="r">NVL / DT</th><th class="r">Hủy / Xuất bán</th><th class="r">Hao hụt / Xuất bán</th>
+        </tr></thead>
+        <tbody data-draw="sosanh"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="ca-card" id="chon-chi-so">
+    <h2 class="ca-h2">Xem theo chỉ số</h2>
+    <div class="ca-tabs" role="group" aria-label="Chọn chỉ số">
+      <button type="button" data-xem="cp_nvl" aria-pressed="false">Chi phí NVL</button>
+      <button type="button" data-xem="xuat_ban" aria-pressed="false">Xuất bán</button>
+      <button type="button" data-xem="huy_hang" aria-pressed="false">Hủy hàng</button>
+      <button type="button" data-xem="hao_hut" aria-pressed="false">Hao hụt</button>
+    </div>
+    <p class="ca-note">Chỉ số chọn ở đây áp dụng cho 3 phần bên dưới: biểu đồ theo tháng, biểu đồ theo loại và bảng chi tiết. Không tính dụng cụ, decor, tiêu hao. Hao hụt là phần thiếu so với tồn lý thuyết.</p>
+  </section>
+
+  <div class="ca-two">
+    <section class="ca-card" id="theo-loai">
+      <h2 class="ca-h2"><span data-draw="xemten">—</span> – tháng đang chọn</h2>
+      <div class="ca-tabs" role="group" aria-label="Nhóm biểu đồ theo">
+        <button type="button" data-nhomparam="nhom" data-nhom="loai" aria-pressed="true">Theo loại</button>
+        <button type="button" data-nhomparam="nhom" data-nhom="mat_hang" aria-pressed="false">Theo mặt hàng</button>
+      </div>
+      <p class="ca-note">Bấm một cột để lọc: theo loại thì lọc bảng và biểu đồ theo tháng theo loại đó; theo mặt hàng thì xem riêng mặt hàng đó. Đang chọn một loại thì “theo mặt hàng” chỉ hiện mặt hàng của loại đó.</p>
+      <div class="ca-chart" data-draw="loai"></div>
+    </section>
+
+    <section class="ca-card" id="top-nvl">
+      <h2 class="ca-h2">Chi tiết nguyên liệu – <span data-draw="xemten">—</span></h2>
+      <div class="ca-tools">
+        <input type="search" class="ca-search" data-search="top" placeholder="Tìm nguyên liệu hoặc loại…" aria-label="Tìm nguyên liệu">
+        <span data-draw="chiploai" data-param="loai"></span>
+        <span data-draw="chiploai" data-param="nvl" data-label="Nguyên liệu"></span>
+      </div>
+      <p class="ca-note">Bấm tiêu đề cột để sắp xếp. Bấm một dòng để xem riêng nguyên liệu đó trên biểu đồ theo tháng. Bấm một cột trong biểu đồ “theo loại” để chỉ xem loại đó.</p>
+      <div class="ca-tablewrap">
+        <table class="ca-table" data-sortfor="top">
+          <thead><tr><th data-field="ten" aria-sort="none">Nguyên liệu</th><th data-field="phan_loai" aria-sort="none">Loại</th><th data-field="gia_tri" class="r" aria-sort="descending">Giá trị (đ)</th></tr></thead>
+          <tbody data-draw="top"></tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <section class="ca-card" id="chi-so-theo-thang">
+    <h2 class="ca-h2"><span data-draw="xemten">—</span> theo tháng<span data-draw="nvlten"></span></h2>
+    <p class="ca-note">Theo chi nhánh và loại (hoặc nguyên liệu) đang chọn (đơn vị: triệu đồng). Bấm vào một cột để chọn tháng đó.</p>
+    <div class="ca-chart" data-draw="metrictrend"></div>
+  </section>
+
+  <section class="ca-card" id="xu-huong">
+    <h2 class="ca-h2"><span data-draw="tyleten">—</span> theo tháng</h2>
+    <div class="ca-tabs" role="group" aria-label="Chọn tỷ lệ">
+      <button type="button" data-tyle="pct_cp" aria-pressed="false">Tổng chi phí / Doanh thu</button>
+      <button type="button" data-tyle="pct_nvl_dt" aria-pressed="false">Chi phí NVL / Doanh thu</button>
+      <button type="button" data-tyle="pct_xb_dt" aria-pressed="false">Xuất bán / Doanh thu</button>
+      <button type="button" data-tyle="ty_le_huy" aria-pressed="false">Hủy hàng / Xuất bán</button>
+      <button type="button" data-tyle="pct_hh_xb" aria-pressed="false">Hao hụt / Xuất bán</button>
+    </div>
+    <p class="ca-note">Từng chi nhánh và toàn hệ thống. Tỷ lệ trên doanh thu chỉ có từ tháng 3/2026, vì doanh thu bắt đầu từ tháng đó. Bấm vào một tháng trên biểu đồ để xem tháng đó.</p>
+    <div class="ca-legend" data-draw="trendlegend"></div>
+    <div class="ca-chart" data-draw="trend"></div>
+  </section>
+  </section>
+
+  <section class="ca-page" id="trang-kho" hidden>
+  <p class="ca-lead">Tháng <b data-draw="kpi" data-source="kho_kpi" data-field="thang">—</b>, kho tổng nhập <b data-draw="kpi" data-source="kho_kpi" data-field="nhap_kho">—</b> và xuất cho chi nhánh <b data-draw="kpi" data-source="kho_kpi" data-field="xuat_kho">—</b>; tồn kho cuối tháng <b data-draw="kpi" data-source="kho_kpi" data-field="ton_cuoi">—</b>.</p>
+
+  <section class="ca-grid" id="kho-the-chinh">
+    <div class="ca-card main"><span class="ca-lbl">Nhập kho</span>
+      <span class="ca-val" data-draw="kpi" data-source="kho_kpi" data-field="nhap_kho">—</span>
+      <span class="ca-sub"><span data-draw="delta" data-source="kho_kpi" data-field="d_nhap_kho" data-good="none">—</span> so với tháng trước</span></div>
+    <div class="ca-card main"><span class="ca-lbl">Xuất kho cho chi nhánh</span>
+      <span class="ca-val" data-draw="kpi" data-source="kho_kpi" data-field="xuat_kho">—</span>
+      <span class="ca-sub"><span data-draw="delta" data-source="kho_kpi" data-field="d_xuat_kho" data-good="none">—</span> so với tháng trước</span></div>
+    <div class="ca-card"><span class="ca-lbl">Tồn kho đầu tháng</span>
+      <span class="ca-val" data-draw="kpi" data-source="kho_kpi" data-field="ton_dau">—</span></div>
+    <div class="ca-card"><span class="ca-lbl">Tồn kho cuối tháng</span>
+      <span class="ca-val" data-draw="kpi" data-source="kho_kpi" data-field="ton_cuoi">—</span>
+      <span class="ca-sub"><span data-draw="delta" data-source="kho_kpi" data-field="d_ton_cuoi" data-good="none">—</span> so với đầu tháng</span></div>
+    <div class="ca-card"><span class="ca-lbl">Chênh lệch kiểm kho (thiếu)</span>
+      <span class="ca-val ca-bad" data-draw="kpi" data-source="kho_kpi" data-field="cl_am">—</span>
+      <span class="ca-sub">Dư: <span data-draw="kpi" data-source="kho_kpi" data-field="cl_duong">—</span></span></div>
+  </section>
+
+  <section class="ca-card" id="kho-xuat-cn">
+    <h2 class="ca-h2">Xuất kho cho từng chi nhánh – tháng đang chọn</h2>
+    <div class="ca-grid">
+      <div><span class="ca-lbl">TVD</span><div class="ca-val" data-draw="kpi" data-source="kho_kpi" data-field="xuat_TVD">—</div></div>
+      <div><span class="ca-lbl">HHT</span><div class="ca-val" data-draw="kpi" data-source="kho_kpi" data-field="xuat_HHT">—</div></div>
+      <div><span class="ca-lbl">KADO</span><div class="ca-val" data-draw="kpi" data-source="kho_kpi" data-field="xuat_KADO">—</div></div>
+      <div><span class="ca-lbl">Khác</span><div class="ca-val" data-draw="kpi" data-source="kho_kpi" data-field="xuat_Khac">—</div></div>
+    </div>
+  </section>
+
+  <section class="ca-card" id="kho-xu-huong">
+    <h2 class="ca-h2">Nhập và xuất kho theo tháng</h2>
+    <p class="ca-note">Bấm vào một tháng để xem tháng đó.</p>
+    <div class="ca-legend"><span><i style="background:var(--cds-chart-muted)"></i>Nhập kho</span><span><i data-draw="khoswatch"></i>Xuất cho chi nhánh</span></div>
+    <div class="ca-chart" data-draw="khotrend"></div>
+  </section>
+
+  <div class="ca-tabs" role="group" aria-label="Chọn chỉ số kho">
+    <button type="button" data-khoxem="xuat" aria-pressed="false">Xuất kho</button>
+    <button type="button" data-khoxem="nhap" aria-pressed="false">Nhập kho</button>
+    <button type="button" data-khoxem="ton" aria-pressed="false">Tồn cuối tháng</button>
+    <button type="button" data-khoxem="chenh_lech" aria-pressed="false">Chênh lệch</button>
+  </div>
+
+  <div class="ca-two">
+    <section class="ca-card" id="kho-theo-loai">
+      <h2 class="ca-h2">Kho tổng – tháng đang chọn</h2>
+      <div class="ca-tabs" role="group" aria-label="Nhóm biểu đồ theo">
+        <button type="button" data-nhomparam="kho_nhom" data-nhom="loai" aria-pressed="true">Theo loại hàng</button>
+        <button type="button" data-nhomparam="kho_nhom" data-nhom="mat_hang" aria-pressed="false">Theo mặt hàng</button>
+      </div>
+      <p class="ca-note">Bấm một cột để lọc bảng bên cạnh. Chênh lệch tính theo độ lớn (cả dư lẫn thiếu). Đang chọn một loại thì “theo mặt hàng” chỉ hiện mặt hàng của loại đó.</p>
+      <div class="ca-chart" data-draw="kholoai"></div>
+    </section>
+    <section class="ca-card" id="kho-chi-tiet">
+      <h2 class="ca-h2">Chi tiết mặt hàng – tháng đang chọn</h2>
+      <div class="ca-tools">
+        <input type="search" class="ca-search" data-search="khobang" placeholder="Tìm mặt hàng hoặc loại…" aria-label="Tìm mặt hàng">
+        <span data-draw="chiploai" data-param="kho_loai"></span>
+        <span data-draw="chiploai" data-param="nvl" data-label="Mặt hàng"></span>
+      </div>
+      <p class="ca-note">Bấm tiêu đề cột để sắp xếp. Bấm một cột trong biểu đồ “theo loại hàng” để chỉ xem loại đó.</p>
+      <div class="ca-tablewrap">
+        <table class="ca-table" data-sortfor="khobang">
+          <thead><tr><th data-field="ten" aria-sort="none">Mặt hàng</th><th data-field="phan_loai" aria-sort="none">Loại</th><th data-field="so_luong" class="r" aria-sort="none">Số lượng</th><th data-field="don_vi" aria-sort="none">ĐVT</th><th data-field="gia_tri" class="r" aria-sort="descending">Giá trị (đ)</th></tr></thead>
+          <tbody data-draw="khobang"></tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+  </section>
+
+  <section class="ca-page" id="trang-nxt" hidden>
+  <p class="ca-lead">Tháng <b data-draw="kpi" data-source="nxt_tong" data-field="thang">—</b>: tồn đầu <b data-draw="kpi" data-source="nxt_tong" data-field="ton_dau">—</b> + nhập <b data-draw="kpi" data-source="nxt_tong" data-field="nhap">—</b> − đầu ra <b data-draw="kpi" data-source="nxt_tong" data-field="dau_ra">—</b> → tồn cuối <b data-draw="kpi" data-source="nxt_tong" data-field="ton_cuoi">—</b>.</p>
+
+  <section class="ca-grid" id="nxt-the">
+    <div class="ca-card"><span class="ca-lbl">Tồn đầu tháng</span>
+      <span class="ca-val" data-draw="kpi" data-source="nxt_tong" data-field="ton_dau">—</span></div>
+    <div class="ca-card"><span class="ca-lbl">Nhập trong tháng</span>
+      <span class="ca-val" data-draw="kpi" data-source="nxt_tong" data-field="nhap">—</span>
+      <span class="ca-sub">Từ kho tổng, mua tại chi nhánh, chuyển nội bộ</span></div>
+    <div class="ca-card main"><span class="ca-lbl">Đầu ra</span>
+      <span class="ca-val" data-draw="kpi" data-source="nxt_tong" data-field="dau_ra">—</span>
+      <span class="ca-sub">Xuất bán <span data-draw="kpi" data-source="nxt_tong" data-field="xuat_ban">—</span> · Hủy <span data-draw="kpi" data-source="nxt_tong" data-field="huy">—</span> · Hao hụt <span data-draw="kpi" data-source="nxt_tong" data-field="hao_hut">—</span></span></div>
+    <div class="ca-card"><span class="ca-lbl">Tồn cuối tháng (kiểm thực tế)</span>
+      <span class="ca-val" data-draw="kpi" data-source="nxt_tong" data-field="ton_cuoi">—</span></div>
+  </section>
+
+  <section class="ca-card" id="nxt-bang">
+    <h2 class="ca-h2">Chi tiết từng nguyên liệu – tháng và chi nhánh đang chọn</h2>
+    <div class="ca-tools">
+      <div class="ca-tabs" role="group" aria-label="Xem theo">
+        <button type="button" data-nxt="sl" aria-pressed="true">Số lượng</button>
+        <button type="button" data-nxt="gt" aria-pressed="false">Giá tiền</button>
+      </div>
+      <input type="search" class="ca-search" data-search="nxtbang" placeholder="Tìm nguyên liệu hoặc loại…" aria-label="Tìm nguyên liệu">
+    </div>
+    <p class="ca-note">Số lượng tính theo đơn vị lẻ (gr, ml, hũ…). Đầu ra = Xuất bán + Hủy + Hao hụt. Hao hụt là phần thiếu so với tồn lý thuyết (số âm là dư). Không gồm dụng cụ, decor, tiêu hao. Bấm tiêu đề cột để sắp xếp.</p>
+    <div class="ca-tablewrap">
+      <table class="ca-table" data-sortfor="nxtbang">
+        <thead><tr>
+          <th data-field="ten" aria-sort="ascending">Nguyên liệu</th>
+          <th data-field="phan_loai" aria-sort="none">Loại</th>
+          <th data-field="dvt" aria-sort="none">ĐVT</th>
+          <th data-field="ton_dau" class="r" aria-sort="none">Tồn đầu</th>
+          <th data-field="nhap" class="r" aria-sort="none">Nhập</th>
+          <th data-field="xuat_ban" class="r" aria-sort="none">Xuất bán</th>
+          <th data-field="huy" class="r" aria-sort="none">Hủy</th>
+          <th data-field="hao_hut" class="r" aria-sort="none">Hao hụt</th>
+          <th data-field="dau_ra" class="r" aria-sort="none">Tổng đầu ra</th>
+          <th data-field="ton_cuoi" class="r" aria-sort="none">Tồn cuối</th>
+        </tr></thead>
+        <tbody data-draw="nxtbang"></tbody>
+      </table>
+    </div>
+  </section>
+  </section>
+
+  <details class="ca-foot" id="cach-tinh">
+    <summary>Cách tính các chỉ số (giống file Power BI)</summary>
+    <ul>
+      <li>Chi phí NVL = Xuất bán + Hủy hàng − Hao hụt (cột Thành tiền, không tính loại Dụng cụ, Decor, Tiêu hao). Hao hụt âm là thiếu kho nên làm tăng chi phí.</li>
+      <li>Dụng cụ, Decor, Tiêu hao = Nhập CN + Xuất kho tổng của 3 loại này.</li>
+      <li>Tổng chi phí = Chi phí NVL + Dụng cụ, Decor, Tiêu hao. % chi phí = Tổng chi phí / Doanh thu.</li>
+      <li>Xuất bán / Doanh thu, Chi phí NVL / Doanh thu, Hủy hàng / Xuất bán, Hao hụt (phần thiếu) / Xuất bán: tính trên giá trị (đồng); thay đổi so với tháng trước tính bằng điểm %.</li>
+      <li>Tồn đầu, tồn cuối tháng lấy từ sheet Kiểm hàng ở ngày kiểm đầu và cuối tháng.</li>
+      <li>Kho tổng: Nhập kho = sheet Nhập kho tổng; Xuất kho = sheet Xuất kho tổng theo chi nhánh nhận; Tồn đầu/cuối = sheet Kiểm hàng kho ở ngày kiểm đầu và cuối tháng; Chênh lệch = sheet Chênh lệch kho (dư là số dương, thiếu là số âm).</li>
+      <li>Số liệu từ file DATA_A_2026_UPDATE_4.4.2026.xlsx, tháng 1 – 11/2026 (trong file ngày đang ghi năm 2025, đã đổi sang 2026).</li>
+    </ul>
+  </details>
+</div>
+<div class="ca-site-foot">Cập nhật số liệu: <span id="ngay-cap-nhat">—</span> · Tiệm Cà Phê A+</div>
+
+<script src="js/data.js"></script>
+<script src="js/core.js"></script>
+<script src="js/tinh-toan.js"></script>
+<script src="js/ve-bieu-do.js"></script>
+</body>
+</html>
